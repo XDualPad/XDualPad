@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XDualPad — Simulador de Control de Xbox para PC</title>
+  <meta name="description" content="XDualPad simula un control de Xbox nativo (XInput) para PC con Windows con modos Estándar, Shooter (FPS) y Carreras, giroscopio y L3 AUTO. Descarga el instalador para Windows." />
+  <meta name="theme-color" content="#28292b" />
+  <link rel="icon" type="image/jpeg" href="assets/xdualpad-logo.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle matte studio lighting backdrop -->
+  <div class="studio-backdrop" aria-hidden="true"></div>
+
+  <!-- Minimal Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="XDualPad Inicio">
+        <img
+          src="assets/xdualpad-logo.jpg"
+          alt="Logo oficial de XDualPad"
+          class="brand-logo"
+          width="30"
+          height="30"
+        />
+        <span class="brand-name">XDualPad</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link is-active" data-section="inicio">Resumen</a>
+        <a href="#modos" class="nav-link" data-section="modos">Modos</a>
+        <a href="#caracteristicas" class="nav-link" data-section="caracteristicas">Características</a>
+        <a href="#como-funciona" class="nav-link" data-section="como-funciona">Cómo funciona</a>
+        <a href="#descargas" class="nav-link" data-section="descargas">Descargas</a>
+        <a href="#requisitos" class="nav-link" data-section="requisitos">Especificaciones</a>
+        <a href="./Politicas.html" class="nav-link" data-section="terminos">Terminos y condiciones</a>
+        <a href="#faq" class="nav-link" data-section="faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#descargas" class="btn-header">Descargar</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#inicio" class="mobile-nav-link">Resumen</a>
+      <a href="#modos" class="mobile-nav-link">Modos</a>
+      <a href="#caracteristicas" class="mobile-nav-link">Características</a>
+      <a href="#como-funciona" class="mobile-nav-link">Cómo funciona</a>
+      <a href="#descargas" class="mobile-nav-link">Descargas</a>
+      <a href="#requisitos" class="mobile-nav-link">Especificaciones</a>
+       <a href="./Politicas.html" class="mobile-nav-link">Terminos y condiciones</a>
+      <a href="#faq" class="mobile-nav-link">FAQ</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION + INTERACTIVE TELEMETRY STAGE -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="status-dot is-live" aria-hidden="true"></span>
+            <span>XDualPad · Xbox Native (XInput) para Windows</span>
+          </div>
+          <h1 class="hero-title">Control de Xbox virtual.<br />Precisión nativa en tu PC.</h1>
+          <p class="hero-subtitle">
+            XDualPad convierte tu dispositivo en un mando de Xbox nativo reconocido al instante por Windows,
+            con diseños especializados para juegos Estándar, Shooter (FPS) y Carreras, giroscopio y gatillos progresivos.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#descargas" class="btn btn-primary" id="hero-win-cta">
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3 5.55 10.95 4.4v7.15H3V5.55Zm8.95-1.3L21 3v8.55h-9.05V4.25ZM3 12.55h7.95v7.15L3 18.55v-6Zm8.95 0H21V21l-9.05-1.25v-7.2Z"/>
+              </svg>
+              <span>Descargar para Windows</span>
+              <span class="btn-meta" id="hero-win-version">v1.0.0 · x64</span>
+            </a>
+
+            <a href="#descarga-android" class="btn btn-secondary">
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <rect x="6" y="3" width="12" height="18" rx="2.5"/>
+                <line x1="10.5" y1="17.5" x2="13.5" y2="17.5" stroke-linecap="round"/>
+              </svg>
+              <span>App para Android</span>
+              <span class="badge-soon">Próximamente</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE TELEMETRY STAGE -->
+        <div class="telemetry-stage" id="telemetry-stage" aria-label="Vista interactiva de telemetría de XDualPad">
+          <div class="stage-tabs" role="tablist" aria-label="Módulos de XDualPad">
+            <span class="stage-glyph" aria-hidden="true">≡ + ←</span>
+            <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" data-tab="overview">Overview</button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-tab="sticks">Sticks</button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-tab="triggers">Triggers</button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-tab="buttons">Buttons</button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-tab="motors">Motors</button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-tab="polling">Polling Rate</button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-tab="device">Device Info</button>
+            <span class="stage-glyph" aria-hidden="true">→</span>
+          </div>
+
+          <!-- Top Triggers Row (LT / RT) -->
+          <div class="triggers-row" id="triggers-row">
+            <div class="trigger-meter" data-trigger="lt" title="Arrastra para probar LT">
+              <span class="telemetry-label">LT</span>
+              <div class="trigger-track" role="slider" aria-label="Gatillo izquierdo LT" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                <div class="trigger-fill" id="lt-fill"></div>
+              </div>
+              <span class="telemetry-value"><strong id="lt-pct">0%</strong> <small id="lt-raw">0</small></span>
+            </div>
+
+            <div class="trigger-meter" data-trigger="rt" title="Arrastra para probar RT">
+              <span class="telemetry-label">RT</span>
+              <div class="trigger-track" role="slider" aria-label="Gatillo derecho RT" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                <div class="trigger-fill" id="rt-fill"></div>
+              </div>
+              <span class="telemetry-value"><strong id="rt-pct">0%</strong> <small id="rt-raw">0</small></span>
+            </div>
+          </div>
+
+          <!-- Main 3-Column Stage: Left Stick | Controller Visual | Right Stick -->
+          <div class="stage-main">
+            <div class="stick-panel" id="left-stick-panel">
+              <div class="stick-reticle" id="stick-left" title="Arrastra el puntero para mover el stick izquierdo" aria-label="Stick izquierdo interactivo">
+                <div class="reticle-ring"></div>
+                <div class="reticle-axis-x"></div>
+                <div class="reticle-axis-y"></div>
+                <div class="reticle-dot" id="stick-left-dot"></div>
+              </div>
+              <div class="stick-readout">
+                <div class="axis-stat">
+                  <span class="axis-name">X</span>
+                  <span class="axis-pct" id="ls-x-pct">0%</span>
+                  <span class="axis-raw" id="ls-x-raw">0</span>
+                </div>
+                <div class="axis-stat">
+                  <span class="axis-name">Y</span>
+                  <span class="axis-pct" id="ls-y-pct">0%</span>
+                  <span class="axis-raw" id="ls-y-raw">0</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="controller-showcase">
+              <div class="hero-pad-frame">
+                <img
+                  src="assets/mode-standard.jpg?v=2"
+                  alt="Control estándar oficial de XDualPad en acabado grafito mate texturizado"
+                  class="controller-img"
+                  draggable="false"
+                />
+              </div>
+              <div class="stage-info-pill" id="stage-info-pill" aria-live="polite">
+                <span class="info-pill-label" id="info-pill-label">Vista general</span>
+                <span class="info-pill-sep">·</span>
+                <span class="info-pill-text" id="info-pill-text">Arrastra los sticks o gatillos para probar la respuesta en tiempo real</span>
+              </div>
+            </div>
+
+            <div class="stick-panel" id="right-stick-panel">
+              <div class="stick-reticle" id="stick-right" title="Arrastra el puntero para mover el stick derecho" aria-label="Stick derecho interactivo">
+                <div class="reticle-ring"></div>
+                <div class="reticle-axis-x"></div>
+                <div class="reticle-axis-y"></div>
+                <div class="reticle-dot" id="stick-right-dot"></div>
+              </div>
+              <div class="stick-readout">
+                <div class="axis-stat">
+                  <span class="axis-name">X</span>
+                  <span class="axis-pct" id="rs-x-pct">0%</span>
+                  <span class="axis-raw" id="rs-x-raw">0</span>
+                </div>
+                <div class="axis-stat">
+                  <span class="axis-name">Y</span>
+                  <span class="axis-pct" id="rs-y-pct">0%</span>
+                  <span class="axis-raw" id="rs-y-raw">0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Status Bar -->
+          <div class="stage-footer-bar">
+            <button type="button" class="stage-action" id="btn-demo-toggle" aria-pressed="false">
+              <span class="key-hint">D</span>
+              <span>Simular movimiento</span>
+            </button>
+
+            <div class="stage-status-center">
+              <span class="key-hint">LB</span>
+              <span class="status-primary" id="controller-slot-label">Mando 1</span>
+              <span class="status-pill-indicator"></span>
+              <span class="status-muted">1/4</span>
+              <span class="key-hint">RB</span>
+            </div>
+
+            <div class="stage-status-mode">
+              <span class="key-hint">X</span>
+              <span class="status-primary">Xbox Native</span>
+            </div>
+
+            <button type="button" class="stage-action" id="btn-reset-telemetry">
+              <span class="key-hint">R</span>
+              <span>Reset</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL APP INTERFACE MODES SHOWCASE -->
+    <section class="section section-divider" id="modos">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <span class="section-kicker">Interfaz de XDualPad</span>
+            <h2 class="section-title">Tres modos de control reales, adaptados a cada género</h2>
+            <p class="section-desc">
+              Cambia de distribución al instante según el juego: doble stick clásico, cámara táctil con disparo rápido para shooters o pedales progresivos para conducción.
+            </p>
+          </div>
+
+          <div class="mode-tabs" role="tablist" aria-label="Modos de interfaz de XDualPad">
+            <button type="button" class="mode-tab is-active" role="tab" aria-selected="true" data-mode="standard">Estándar</button>
+            <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="shooter">Shooter / FPS</button>
+            <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="racing">Carreras</button>
+          </div>
+        </div>
+
+        <!-- Minimalist Horizontal Device Bezel displaying real XDualPad screenshot -->
+        <div class="mode-viewer">
+          <div class="device-bezel">
+            <img
+              src="assets/mode-standard.jpg?v=2"
+              alt="Interfaz de XDualPad en Modo Estándar con doble stick LS y RS"
+              class="mode-screenshot"
+              id="mode-screenshot"
+            />
+          </div>
+
+          <div class="mode-caption-bar">
+            <div class="mode-caption-main">
+              <span class="mode-caption-tag" id="mode-caption-tag">Modo 01 · Estándar</span>
+              <h3 class="mode-caption-title" id="mode-caption-title">Control clásico con doble stick analógico</h3>
+              <p class="mode-caption-desc" id="mode-caption-desc">
+                Distribución completa con ZONA LS y ZONA RS de acabado texturizado, gatillos analógicos LT/RT con lectura porcentual, botones dedicados L3/R3, L3 AUTO y barra superior unificada.
+              </p>
+            </div>
+            <ul class="mode-highlights" id="mode-highlights">
+              <li>ZONA LS + ZONA RS</li>
+              <li>L3 AUTO + L3 / R3</li>
+              <li>Gatillos LT / RT 0–100 %</li>
+              <li>Mando 1 – 4</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3 Quick Selector Thumbnails -->
+        <div class="mode-thumbs" aria-label="Vista previa de los tres modos">
+          <button type="button" class="mode-thumb is-active" data-mode="standard">
+            <div class="mode-thumb-img-wrap">
+              <img src="assets/mode-standard.jpg?v=2" alt="Vista previa Modo Estándar" loading="lazy" />
+            </div>
+            <div class="mode-thumb-meta">
+              <span class="mode-thumb-title">Estándar</span>
+              <span class="mode-thumb-sub">Doble stick LS/RS · Uso general</span>
+            </div>
+          </button>
+
+          <button type="button" class="mode-thumb" data-mode="shooter">
+            <div class="mode-thumb-img-wrap">
+              <img src="assets/mode-shooter.jpg?v=2" alt="Vista previa Modo Shooter FPS" loading="lazy" />
+            </div>
+            <div class="mode-thumb-meta">
+              <span class="mode-thumb-title">Shooter / FPS</span>
+              <span class="mode-thumb-sub">Panel táctil CÁMARA RS · Botón FIRE</span>
+            </div>
+          </button>
+
+          <button type="button" class="mode-thumb" data-mode="racing">
+            <div class="mode-thumb-img-wrap">
+              <img src="assets/mode-racing.jpg?v=2" alt="Vista previa Modo Carreras" loading="lazy" />
+            </div>
+            <div class="mode-thumb-meta">
+              <span class="mode-thumb-title">Carreras</span>
+              <span class="mode-thumb-sub">Pedales LT FRENAR · RT ACELERAR</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="section section-divider" id="caracteristicas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Arquitectura</span>
+          <h2 class="section-title">Diseñado para responder como un mando real</h2>
+          <p class="section-desc">
+            Cada detalle de XDualPad está pensado para ofrecer emulación XInput limpia, controles cómodos en pantalla táctil y bajo consumo en PC.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M8.5 8.5c2.2 1.8 4.8 4.4 7 7M15.5 8.5c-2.2 1.8-4.8 4.4-7 7" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Emulación Xbox Native (XInput)</h3>
+            <p class="feature-text">
+              Windows reconoce XDualPad como un control estándar de Xbox. Funciona de inmediato en Steam, Xbox Game Pass, Epic Games y emuladores.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="8"/>
+                <line x1="12" y1="2" x2="12" y2="22"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <circle cx="12" cy="12" r="2" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Cámara RS táctil y botón FIRE</h3>
+            <p class="feature-text">
+              El modo Shooter reemplaza el stick derecho por una superficie táctil amplia para apuntar con precisión junto a un botón dedicado de disparo.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="4" y="5" width="6.5" height="14" rx="1.8"/>
+                <rect x="13.5" y="3" width="6.5" height="16" rx="1.8"/>
+                <path d="M6 10h2.5M6 13h2.5M15.5 8h2.5M15.5 11h2.5M15.5 14h2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Pedales y gatillos progresivos</h3>
+            <p class="feature-text">
+              Control analógico de 0 % a 100 % en LT y RT, con pedales verticales dedicados de freno y aceleración en el modo Carreras.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4.5 12a7.5 7.5 0 0 1 13.4-4.6M19.5 12a7.5 7.5 0 0 1-13.4 4.6" stroke-linecap="round"/>
+                <path d="M18 4.5v3h-3M6 19.5v-3h3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Giroscopio y L3 AUTO</h3>
+            <p class="feature-text">
+              Activa el giroscopio integrado para apuntar o conducir inclinando el teléfono y utiliza L3 AUTO para correr sin mantener presionado el stick.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M13 2L4.5 13.5H11L10 22L19.5 10.5H13L13 2Z" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Multi-mando y baja latencia</h3>
+            <p class="feature-text">
+              Conecta hasta 4 mandos simultáneos (`Mando 1` – `Mando 4`) en la misma PC por red local Wi-Fi o USB con mínima carga de CPU.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3l7.5 3.5V12c0 4.5-3.2 7.8-7.5 9-4.3-1.2-7.5-4.5-7.5-9V6.5L12 3Z" stroke-linejoin="round"/>
+                <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Instalación guiada en Windows</h3>
+            <p class="feature-text">
+              Un único instalador para Windows 10 y Windows 11 que configura el servidor de XDualPad y el controlador virtual XInput sin pasos complejos.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section class="section section-divider" id="como-funciona">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Flujo de uso</span>
+          <h2 class="section-title">Listo en tres pasos</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-item">
+            <span class="step-num">01</span>
+            <h3 class="step-title">Instala XDualPad en Windows</h3>
+            <p class="step-text">
+              Descarga y ejecuta el instalador para PC. El asistente configura el servicio receptor y el controlador virtual de Xbox automáticamente.
+            </p>
+          </div>
+
+          <div class="step-item">
+            <span class="step-num">02</span>
+            <h3 class="step-title">Enlaza tu dispositivo Android</h3>
+            <p class="step-text">
+              Conecta tu teléfono por red local Wi-Fi o USB (app de Android próximamente disponible) y elige entre Estándar, Shooter o Carreras.
+            </p>
+          </div>
+
+          <div class="step-item">
+            <span class="step-num">03</span>
+            <h3 class="step-title">Juega al instante</h3>
+            <p class="step-text">
+              Abre cualquier título compatible con mando en tu PC. Windows reconocerá XDualPad como un control de Xbox nativo sin configuración extra.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOADS SECTION -->
+    <section class="section section-divider" id="descargas">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Descargas oficiales</span>
+          <h2 class="section-title">Obtén XDualPad</h2>
+          <p class="section-desc">
+            Actualmente el instalador estable está disponible únicamente para Windows. La aplicación complementaria para Android se publicará próximamente.
+          </p>
+        </div>
+
+        <div class="downloads-grid">
+          <!-- Windows Card (Available) -->
+          <article class="download-card is-available" id="descarga-windows">
+            <div class="download-card-top">
+              <div class="platform-identity">
+                <span class="platform-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 5.55 10.95 4.4v7.15H3V5.55Zm8.95-1.3L21 3v8.55h-9.05V4.25ZM3 12.55h7.95v7.15L3 18.55v-6Zm8.95 0H21V21l-9.05-1.25v-7.2Z"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="platform-name">XDualPad para Windows</h3>
+                  <span class="platform-sub">Servidor de escritorio + controlador virtual</span>
+                </div>
+              </div>
+              <span class="availability-tag is-live">
+                <span class="status-dot is-live"></span>
+                Disponible
+              </span>
+            </div>
+
+            <p class="download-desc">
+              Incluye el servidor local de XDualPad, gestión de mandos virtuales (hasta 4 simultáneos) y soporte nativo de emulación Xbox (XInput).
+            </p>
+
+            <dl class="download-meta">
+              <div>
+                <dt>Versión</dt>
+                <dd id="dl-win-version">1.0.0</dd>
+              </div>
+              <div>
+                <dt>Sistema</dt>
+                <dd>Windows 10 / 11 (64-bit)</dd>
+              </div>
+              <div>
+                <dt>Formato</dt>
+                <dd id="dl-win-format">Instalador (.exe)</dd>
+              </div>
+              <div>
+                <dt>Tamaño aprox.</dt>
+                <dd id="dl-win-size">24 MB</dd>
+              </div>
+            </dl>
+
+            <div class="download-actions">
+              <a
+                href="downloads/XDualPad-Setup-Windows.exe"
+                download
+                class="btn btn-primary btn-full"
+                id="win-download-btn"
+              >
+                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M12 4v11m0 0l-4-4m4 4l4-4" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M5 19h14" stroke-linecap="round"/>
+                </svg>
+                <span>Descargar instalador para Windows</span>
+              </a>
+              <p class="download-footnote" id="win-checksum-note">
+                Archivo: <code>XDualPad-Setup-Windows.exe</code> · Requiere permisos de administrador para instalar el driver XInput.
+              </p>
+            </div>
+          </article>
+
+          <!-- Android Card (Coming Soon) -->
+          <article class="download-card is-upcoming" id="descarga-android">
+            <div class="download-card-top">
+              <div class="platform-identity">
+                <span class="platform-icon is-muted" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M6.5 10.5A5.5 5.5 0 0 1 17.5 10.5V16a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2v-5.5Z"/>
+                    <path d="M8.5 5.8 7 3.8M15.5 5.8 17 3.8" stroke-linecap="round"/>
+                    <circle cx="10" cy="9.5" r="0.7" fill="currentColor" stroke="none"/>
+                    <circle cx="14" cy="9.5" r="0.7" fill="currentColor" stroke="none"/>
+                    <path d="M4.5 11.5v4M19.5 11.5v4" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="platform-name">XDualPad para Android</h3>
+                  <span class="platform-sub">Mando táctil con modos Estándar, FPS y Carreras</span>
+                </div>
+              </div>
+              <span class="availability-tag is-soon">
+                <span class="status-dot is-soon"></span>
+                Próximamente
+              </span>
+            </div>
+
+            <p class="download-desc">
+              La aplicación móvil incluirá los tres diseños táctiles (Estándar, Shooter/FPS y Carreras), giroscopio integrado, L3 AUTO y descubrimiento automático del PC.
+            </p>
+
+            <dl class="download-meta">
+              <div>
+                <dt>Estado</dt>
+                <dd>En preparación</dd>
+              </div>
+              <div>
+                <dt>Compatibilidad</dt>
+                <dd>Android 9.0 o superior</dd>
+              </div>
+              <div>
+                <dt>Conexión</dt>
+                <dd>Wi-Fi local / USB</dd>
+              </div>
+              <div>
+                <dt>Distribución</dt>
+                <dd>APK directo</dd>
+              </div>
+            </dl>
+
+            <div class="download-actions">
+              <button type="button" class="btn btn-disabled btn-full" id="android-download-btn" disabled aria-disabled="true">
+                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                  <circle cx="12" cy="12" r="8.5"/>
+                  <path d="M12 7.5V12l3 2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Descarga para Android · Próximamente</span>
+              </button>
+              <p class="download-footnote">
+                Por ahora solo está publicado el instalador de Windows. El enlace de descarga para Android se habilitará aquí mismo en su lanzamiento.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SYSTEM SPECIFICATIONS TABLE -->
+    <section class="section section-divider" id="requisitos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Device Info</span>
+          <h2 class="section-title">Requisitos y especificaciones técnicas</h2>
+        </div>
+
+        <div class="specs-table" role="region" aria-label="Especificaciones técnicas de XDualPad">
+          <div class="spec-row">
+            <span class="spec-key">Sistema operativo (PC)</span>
+            <span class="spec-val">Windows 10 (1903+) o Windows 11 — 64-bit (x64)</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Protocolo de emulación</span>
+            <span class="spec-val">Xbox 360 / Xbox Native (XInput estándar de Windows)</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Modos táctiles disponibles</span>
+            <span class="spec-val">Estándar (LS/RS) · Shooter / FPS (Cámara RS + FIRE) · Carreras (Pedales LT/RT)</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Funciones integradas</span>
+            <span class="spec-val">Giroscopio · L3 AUTO (sprint automático) · Gatillos analógicos 0–100 %</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Controles simultáneos</span>
+            <span class="spec-val">Hasta 4 dispositivos virtuales activos (Mando 1 – Mando 4)</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Aplicación móvil (Android)</span>
+            <span class="spec-val">Android 9.0+ · Próximamente</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="section section-divider" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Soporte</span>
+          <h2 class="section-title">Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question">
+              <span>¿Necesito instalar controladores adicionales por separado?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                No. El instalador de Windows incluye y configura automáticamente el controlador virtual necesario para que Windows reconozca XDualPad como un control de Xbox sin pasos manuales.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>¿Con qué plataformas y juegos es compatible XDualPad?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Al emular un control Xbox Native (XInput), es compatible con la gran mayoría de juegos de PC en Steam, Xbox Game Pass, Epic Games Store, EA App, GOG y emuladores.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>¿Qué diferencia hay entre los modos Estándar, Shooter y Carreras?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                El modo <strong>Estándar</strong> ofrece la disposición completa con sticks <code>LS</code> y <code>RS</code>; el modo <strong>Shooter</strong> incorpora una zona táctil amplia de <code>CÁMARA RS</code> y botón <code>FIRE</code>; y el modo <strong>Carreras</strong> sustituye los gatillos por pedales verticales progresivos de <code>FRENAR</code> y <code>ACELERAR</code>.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>¿Cuándo estará disponible la aplicación de Android?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                La app de Android se encuentra en etapa final de pruebas. Por el momento solo está disponible el instalador de Windows y habilitaremos la descarga móvil en esta misma página en cuanto sea publicada.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Sober Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="assets/xdualpad-logo.jpg" alt="" class="footer-logo" width="20" height="20" aria-hidden="true" />
+        <span class="footer-brand">XDualPad</span>
+        <span class="footer-sep">·</span>
+        <span class="footer-note">Simulador de control Xbox para PC</span>
+      </div>
+      <div class="footer-right">
+        <a href="#modos">Modos</a>
+        <span class="footer-sep">·</span>
+        <a href="#descargas">Windows (Disponible)</a>
+        <span class="footer-sep">·</span>
+        <a href="#descarga-android">Android (Próximamente)</a>
+        <span class="footer-sep">·</span>
+        <span class="footer-copy">© <span id="current-year">2026</span> XDualPad</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Clean Modal for Missing Local Installer Binary -->
+  <div class="modal-backdrop" id="download-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="modal-title">Instalador de Windows pendiente de adjuntar</h3>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar">×</button>
+      </div>
+      <p class="modal-body">
+        La página está lista para distribuir <code>XDualPad-Setup-Windows.exe</code>, pero el archivo ejecutable aún no se ha colocado en la carpeta <code>downloads/</code> del sitio.
+      </p>
+      <div class="modal-code-hint">
+        Ruta esperada: <code>downloads/XDualPad-Setup-Windows.exe</code><br />
+        También puedes configurar una URL externa (GitHub Releases, CDN, etc.) en <code>app.js</code>.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="modal-ok">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

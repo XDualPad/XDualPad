@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — XDualPad</title>
+  <meta name="description" content="Política de Privacidad oficial de XDualPad para Android (Google Play)." />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --surface: #121923;
+      --surface-alt: #182230;
+      --border: #243244;
+      --text: #e6edf5;
+      --muted: #9fb0c4;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --ok: #34d399;
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fb;
+        --surface: #ffffff;
+        --surface-alt: #f0f4f9;
+        --border: #dce4ee;
+        --text: #111827;
+        --muted: #4b5563;
+        --accent: #0284c7;
+        --accent-soft: rgba(2, 132, 199, 0.10);
+        --ok: #059669;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 28px 24px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 11px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-switch button {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.02rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    p:last-child, ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .summary-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .summary-card strong {
+      display: block;
+      font-size: 0.92rem;
+      margin-bottom: 4px;
+      color: var(--ok);
+    }
+
+    .summary-card span {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.93rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 5px;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    [data-lang="en"] {
+      display: none;
+    }
+
+    html[lang="en"] [data-lang="es"] {
+      display: none;
+    }
+
+    html[lang="en"] [data-lang="en"] {
+      display: block;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 18px 14px 48px;
+      }
+      header, section {
+        padding: 20px 18px;
+      }
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      thead {
+        display: none;
+      }
+      tr {
+        border-bottom: 1px solid var(--border);
+        padding: 10px 0;
+      }
+      td {
+        border: none;
+        padding: 4px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="badge">XDualPad · Android</div>
+        <div data-lang="es">
+          <h1>Política de Privacidad</h1>
+          <p class="meta">Aplicación: <strong>XDualPad</strong>· Última actualización: 17 de diciembre de 2026</p>
+        </div>
+        <div data-lang="en">
+          <h1>Privacy Policy</h1>
+          <p class="meta">Application: <strong>XDualPad</strong> (<code>com.aistudio.xpadlink.k8m4qx</code>) · Last updated: December 17, 2026</p>
+        </div>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" id="btn-es" class="active" onclick="setLang('es')">Español</button>
+        <button type="button" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ===================== SPANISH VERSION ===================== -->
+    <main data-lang="es">
+      <section>
+        <h2>1. Introducción</h2>
+        <p>
+          Esta Política de Privacidad describe cómo la aplicación móvil <strong>XDualPad</strong> (en adelante, "la Aplicación") trata la información cuando la utilizas en dispositivos Android para controlar juegos en PC mediante tu red Wi-Fi local.
+        </p>
+        <p>
+          Nos comprometemos a proteger tu privacidad. XDualPad está diseñada para funcionar sin requerir registro de usuario ni cuentas propias, y procesa el control del mando directamente en tu red local.
+        </p>
+        <div class="summary-grid">
+          <div class="summary-card">
+            <strong>Sin cuentas ni registro</strong>
+            <span>No solicitamos nombre, correo electrónico, contraseña ni número de teléfono para usar la app.</span>
+          </div>
+          <div class="summary-card">
+            <strong>Control 100% en red local</strong>
+            <span>Las pulsaciones del mando, vibración y giroscopio se envían solo dentro de tu red Wi-Fi privada.</span>
+          </div>
+          <div class="summary-card">
+            <strong>Sin cámara ni micrófono</strong>
+            <span>No solicitamos acceso a cámara, micrófono, contactos, archivos ni ubicación GPS.</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>2. Información que recopilamos y datos almacenados localmente</h2>
+        <h3>2.1. Datos que NO recopilamos directamente</h3>
+        <p>
+          El desarrollador de XDualPad no opera servidores propios para almacenar datos personales de los usuarios. No recopilamos nombres, direcciones postales, contactos, fotografías, audios ni ubicación precisa.
+        </p>
+
+        <h3>2.2. Datos guardados únicamente en tu dispositivo</h3>
+        <ul>
+          <li><strong>Preferencias y perfiles de control:</strong> idioma seleccionado, diseño personalizado de botones (HUD), perfiles de control, perfil de sonido, sensibilidad y frecuencia de muestreo. Estos ajustes se almacenan localmente mediante Android DataStore y pueden respaldarse con la copia de seguridad automática de Android si la tienes habilitada en tu dispositivo.</li>
+          <li><strong>Vinculación en red local y recibo offline Pro:</strong> nombre de equipo PC, dirección IP local, puerto UDP, un identificador aleatorio de dispositivo para enlazar el mando en tu PC y un comprobante firmado de compra Pro (válido temporalmente para redes Wi-Fi sin Internet). Estos datos permanecen únicamente en tu dispositivo y están <strong>excluidos</strong> de las copias de seguridad en la nube de Android.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Permisos de Android y sensores</h2>
+        <p>XDualPad solicita únicamente los permisos estrictamente necesarios para su funcionamiento:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Permiso / Sensor</th>
+              <th>Finalidad</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code></td>
+              <td>Descubrir la app XDualPad Desktop en tu red Wi-Fi local (LAN), enviar entradas del mando con baja latencia por UDP local, mostrar anuncios en la versión gratuita, consultar configuración remota y verificar compras de Google Play.</td>
+            </tr>
+            <tr>
+              <td><code>VIBRATE</code></td>
+              <td>Reproducir respuesta háptica y vibración (rumble) del mando en tu dispositivo Android.</td>
+            </tr>
+            <tr>
+              <td>Sensores de movimiento (giroscopio / acelerómetro)</td>
+              <td>Usados únicamente de forma local en tiempo real cuando activas la conducción por movimiento; los datos de sensores nunca se graban ni se envían a terceros.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>4. Servicios de terceros utilizados</h2>
+        <p>
+          Para ofrecer anuncios opcionales en la versión gratuita, compras integradas y configuración remota, XDualPad integra los siguientes SDK de terceros, los cuales pueden recopilar identificadores técnicos y datos de diagnóstico conforme a sus propias políticas de privacidad:
+        </p>
+        <ul>
+          <li>
+            <strong>Google AdMob (Google LLC):</strong> utilizado únicamente en la versión gratuita para mostrar anuncios recompensados opcionales (por ejemplo, para desbloquear temporalmente sonidos, vibración, giroscopio o mayor frecuencia de muestreo). AdMob puede recopilar el <strong>ID de publicidad de Android (<code>AD_ID</code>)</strong>, dirección IP, información técnica del dispositivo e interacciones con anuncios para ofrecer y medir publicidad. Los usuarios con licencia <strong>XDualPad Pro</strong> no ven anuncios.
+            <br />Política de privacidad: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a> · Configuración de anuncios: <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">https://adssettings.google.com/</a>
+          </li>
+          <li>
+            <strong>Google Play Billing y RevenueCat (RevenueCat, Inc.):</strong> utilizados para procesar y verificar la compra única de <strong>XDualPad Pro</strong> (<code>lifetime</code>) y restaurar compras anteriores. Los datos de pago (tarjetas, facturación) son gestionados exclusivamente por Google Play y nunca son accesibles para XDualPad. RevenueCat recibe un identificador anónimo de usuario de la app y el estado del recibo/entitlement de compra (<code>xdualpad_pro</code>) para validar el acceso Pro.
+            <br />Política de privacidad de RevenueCat: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">https://www.revenuecat.com/privacy</a>
+          </li>
+          <li>
+            <strong>Firebase Remote Config (Google LLC):</strong> utilizado para obtener parámetros técnicos no personales de configuración de la app (por ejemplo, parámetros de anuncios recompensados). Firebase puede procesar identificadores de instancia de la app y datos básicos de versión del sistema operativo y de la aplicación.
+            <br />Privacidad y seguridad de Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>
+          </li>
+          <li>
+            <strong>Google Play In-App Updates (Google LLC):</strong> utilizado para comprobar e instalar actualizaciones obligatorias directamente a través de Google Play Store.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Seguridad de los datos</h2>
+        <p>
+          Aplicamos medidas técnicas razonables para proteger la comunicación y los datos locales de la Aplicación:
+        </p>
+        <ul>
+          <li>Todas las conexiones externas de los SDK de terceros se realizan mediante cifrado en tránsito (HTTPS/TLS).</li>
+          <li>El tráfico UDP del mando y el desbloqueo de mandos en XDualPad Desktop se restringen exclusivamente a direcciones IP de red local privada (LAN) y utilizan verificación criptográfica HMAC-SHA256 sin transmitir tokens de compra de Google Play en texto plano por la red local.</li>
+          <li>Los datos sensibles locales de vinculación y comprobantes de compra están excluidos de las copias de seguridad en la nube de Android.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Retención y eliminación de datos</h2>
+        <p>
+          Puedes eliminar en cualquier momento todos los ajustes, perfiles de control, datos de vinculación y comprobantes locales borrando el almacenamiento de la Aplicación en los ajustes de Android o desinstalando XDualPad.
+        </p>
+        <p>
+          Para gestionar o restablecer tu ID de publicidad, accede en tu dispositivo Android a <em>Ajustes → Privacidad → Anuncios</em> (o <em>Google → Anuncios</em>). Para consultas sobre compras o solicitudes relacionadas con identificadores procesados por terceros, puedes contactarnos en el correo indicado más abajo.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Privacidad de menores</h2>
+        <p>
+          XDualPad no está dirigida a menores de 13 años (ni a menores por debajo de la edad mínima de consentimiento digital aplicable en tu país) y no recopilamos intencionadamente información personal de menores. Si eres padre, madre o tutor y crees que un menor ha proporcionado datos personales a través de algún servicio vinculado, contáctanos para tomar las medidas oportunas.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Cambios en esta Política de Privacidad</h2>
+        <p>
+          Podemos actualizar esta Política de Privacidad ocasionalmente para reflejar mejoras en la Aplicación o requisitos legales y de Google Play. Cualquier cambio se publicará en esta misma página junto con la fecha de última actualización.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Contacto</h2>
+        <p>
+          Si tienes preguntas, dudas o solicitudes sobre esta Política de Privacidad o el tratamiento de datos en <strong>XDualPad</strong>, puedes escribirnos a:
+        </p>
+        <p>
+          <strong>Correo electrónico:</strong> <a href="mailto:darwin.cerpa1@gmail.com">darwin.cerpa1@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <!-- ===================== ENGLISH VERSION ===================== -->
+    <main data-lang="en">
+      <section>
+        <h2>1. Introduction</h2>
+        <p>
+          This Privacy Policy explains how the <strong>XDualPad</strong> mobile application ("the App") handles information when you use it on Android devices to control PC games over your local Wi-Fi network.
+        </p>
+        <p>
+          We are committed to protecting your privacy. XDualPad does not require account registration or sign-in, and controller communication occurs directly over your private local network.
+        </p>
+        <div class="summary-grid">
+          <div class="summary-card">
+            <strong>No accounts or sign-in</strong>
+            <span>We do not ask for your name, email address, password, or phone number to use the App.</span>
+          </div>
+          <div class="summary-card">
+            <strong>100% local Wi-Fi control</strong>
+            <span>Gamepad inputs, rumble feedback, and gyroscope controls stay inside your private local Wi-Fi network.</span>
+          </div>
+          <div class="summary-card">
+            <strong>No camera or microphone</strong>
+            <span>We do not request access to camera, microphone, contacts, files, or GPS location.</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>2. Information We Collect and Local Storage</h2>
+        <h3>2.1. Data we do NOT collect directly</h3>
+        <p>
+          The developer of XDualPad does not operate proprietary backend servers to store personal user data. We do not collect names, mailing addresses, contacts, photos, audio recordings, or precise location data.
+        </p>
+
+        <h3>2.2. Data stored locally on your device</h3>
+        <ul>
+          <li><strong>Controller preferences and HUD layouts:</strong> selected language, custom HUD button layouts, control profiles, sound profile, sensitivity, and polling rate. These preferences are stored locally via Android DataStore and may be backed up by Android Auto Backup if enabled on your device.</li>
+          <li><strong>Local network pairing and offline Pro receipt:</strong> PC hostname, local IP address, UDP port, a randomly generated device identifier for PC controller slot binding, and a signed temporary Pro verification receipt for offline Wi-Fi networks. This data stays strictly on your device and is <strong>excluded</strong> from Android cloud backup and device transfer.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Android Permissions and Sensors</h2>
+        <p>XDualPad requests only the permissions strictly necessary for its functionality:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Permission / Sensor</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code></td>
+              <td>Discover XDualPad Desktop on your local Wi-Fi network (LAN), stream low-latency UDP controller input locally, load optional rewarded ads in the free edition, fetch remote configuration, and verify Google Play purchases.</td>
+            </tr>
+            <tr>
+              <td><code>VIBRATE</code></td>
+              <td>Deliver haptic button feedback and PC controller rumble on your Android device.</td>
+            </tr>
+            <tr>
+              <td>Motion sensors (gyroscope / accelerometer)</td>
+              <td>Used strictly locally in real time when motion steering is enabled; sensor readings are never recorded, stored, or shared with third parties.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>4. Third-Party Services</h2>
+        <p>
+          To provide optional rewarded ads in the free version, in-app purchases, and remote configuration, XDualPad integrates the following third-party SDKs, which may collect technical identifiers and diagnostics under their own privacy policies:
+        </p>
+        <ul>
+          <li>
+            <strong>Google AdMob (Google LLC):</strong> used only in the free edition to show optional rewarded video ads (for example, to temporarily unlock extra sound profiles, vibration, gyroscope, or higher polling rates). AdMob may collect the <strong>Android Advertising ID (<code>AD_ID</code>)</strong>, IP address, technical device details, and ad interaction data to serve and measure ads. Users with <strong>XDualPad Pro</strong> do not see ads.
+            <br />Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a> · Ad Settings: <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">https://adssettings.google.com/</a>
+          </li>
+          <li>
+            <strong>Google Play Billing &amp; RevenueCat (RevenueCat, Inc.):</strong> used to process and verify the one-time <strong>XDualPad Pro</strong> (<code>lifetime</code>) purchase and restore previous purchases. Payment details (credit cards, billing info) are processed solely by Google Play and are never accessible to XDualPad. RevenueCat receives an anonymous app user ID and Google Play purchase/entitlement status (<code>xdualpad_pro</code>) to validate Pro access.
+            <br />RevenueCat Privacy Policy: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">https://www.revenuecat.com/privacy</a>
+          </li>
+          <li>
+            <strong>Firebase Remote Config (Google LLC):</strong> used to retrieve non-personal technical configuration parameters (such as rewarded ad configuration parameters). Firebase may process app instance identifiers and basic OS/app version metadata.
+            <br />Firebase Privacy &amp; Security: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>
+          </li>
+          <li>
+            <strong>Google Play In-App Updates (Google LLC):</strong> used to check for and install mandatory app updates directly via Google Play Store.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Data Security</h2>
+        <p>We apply reasonable technical safeguards to protect communications and local data:</p>
+        <ul>
+          <li>All external third-party SDK communications use encryption in transit (HTTPS/TLS).</li>
+          <li>UDP gamepad traffic and XDualPad Desktop unlock handshakes are strictly restricted to private local network (LAN) addresses and use HMAC-SHA256 cryptographic verification without sending raw Google Play purchase tokens over the local network.</li>
+          <li>Sensitive local pairing and purchase verification records are excluded from Android cloud backups.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Data Retention and Deletion</h2>
+        <p>
+          You can delete all local preferences, HUD layouts, pairing details, and cached receipts at any time by clearing the App's storage in Android Settings or uninstalling XDualPad.
+        </p>
+        <p>
+          To manage or reset your Advertising ID, go to <em>Settings → Privacy → Ads</em> (or <em>Google → Ads</em>) on your Android device. For purchase inquiries or requests regarding identifiers processed by third-party services, please contact us using the email address below.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Children's Privacy</h2>
+        <p>
+          XDualPad is not directed at children under 13 (or the applicable age of digital consent in your jurisdiction), and we do not knowingly collect personal information from children. If you are a parent or guardian and believe a child has provided personal data through a linked service, please contact us so we can address the issue promptly.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect improvements to the App or legal and Google Play requirements. Any updates will be published on this page with an updated effective date.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have any questions or requests regarding this Privacy Policy or how data is handled in <strong>XDualPad</strong>, please contact us at:
+        </p>
+        <p>
+          <strong>Email:</strong> <a href="mailto:darwin.cerpa1@gmail.com">darwin.cerpa1@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 XDualPad · <code>com.aistudio.xpadlink.k8m4qx</code></p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.title = lang === 'en'
+        ? 'Privacy Policy — XDualPad'
+        : 'Política de Privacidad — XDualPad';
+    }
+  </script>
+</body>
+</html>
