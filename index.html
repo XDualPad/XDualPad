@@ -3,10 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>XDualPad — Simulador de Control de Xbox para PC</title>
-  <meta name="description" content="XDualPad simula un control de Xbox nativo (XInput) para PC con Windows con modos Estándar, Shooter (FPS) y Carreras, giroscopio y L3 AUTO. Descarga el instalador para Windows." />
+  <title>XDualPad — Mando Virtual de Xbox 360 para PC</title>
+  <meta name="description" content="XDualPad convierte tu Android en un mando de Xbox nativo (XInput) para PC con Windows por Wi-Fi local, con modos Estándar, Shooter (FPS) y Carreras, giroscopio y hasta 4 mandos. Descárgalo gratis en Microsoft Store." />
   <meta name="theme-color" content="#28292b" />
   <link rel="icon" type="image/jpeg" href="assets/xdualpad-logo.jpg" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="XDualPad — Control de Xbox virtual para PC" />
+  <meta property="og:description" content="Convierte hasta 4 teléfonos Android en mandos Xbox 360 nativos (XInput) por Wi-Fi local. Disponible gratis en Microsoft Store." />
+  <meta property="og:image" content="assets/xdualpad-logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -39,12 +46,12 @@
         <a href="#como-funciona" class="nav-link" data-section="como-funciona">Cómo funciona</a>
         <a href="#descargas" class="nav-link" data-section="descargas">Descargas</a>
         <a href="#requisitos" class="nav-link" data-section="requisitos">Especificaciones</a>
-        <a href="./Politicas.html" class="nav-link" data-section="terminos">Terminos y condiciones</a>
+        <a href="./Politicas.html" class="nav-link" data-section="terminos">Términos y condiciones</a>
         <a href="#faq" class="nav-link" data-section="faq">FAQ</a>
       </nav>
 
       <div class="header-actions">
-        <a href="#descargas" class="btn-header">Descargar</a>
+        <a href="https://apps.microsoft.com/detail/9NSH10HN4WX7" target="_blank" rel="noopener noreferrer" class="btn-header">Microsoft Store</a>
         <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false">
           <span></span>
           <span></span>
@@ -60,7 +67,7 @@
       <a href="#como-funciona" class="mobile-nav-link">Cómo funciona</a>
       <a href="#descargas" class="mobile-nav-link">Descargas</a>
       <a href="#requisitos" class="mobile-nav-link">Especificaciones</a>
-       <a href="./Politicas.html" class="mobile-nav-link">Terminos y condiciones</a>
+      <a href="./Politicas.html" class="mobile-nav-link">Términos y condiciones</a>
       <a href="#faq" class="mobile-nav-link">FAQ</a>
     </div>
   </header>
@@ -72,21 +79,27 @@
         <div class="hero-copy">
           <div class="eyebrow">
             <span class="status-dot is-live" aria-hidden="true"></span>
-            <span>XDualPad · Xbox Native (XInput) para Windows</span>
+            <span>Disponible en Microsoft Store · Xbox Native (XInput) para Windows</span>
           </div>
           <h1 class="hero-title">Control de Xbox virtual.<br />Precisión nativa en tu PC.</h1>
           <p class="hero-subtitle">
-            XDualPad convierte tu dispositivo en un mando de Xbox nativo reconocido al instante por Windows,
-            con diseños especializados para juegos Estándar, Shooter (FPS) y Carreras, giroscopio y gatillos progresivos.
+            XDualPad convierte tu Android en un mando de Xbox 360 nativo reconocido al instante por Windows a través de tu red Wi-Fi local,
+            con modos especializados Estándar, Shooter (FPS) y Carreras, giroscopio y gatillos progresivos.
           </p>
 
           <div class="hero-cta-row">
-            <a href="#descargas" class="btn btn-primary" id="hero-win-cta">
+            <a
+              href="https://apps.microsoft.com/detail/9NSH10HN4WX7"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              id="hero-store-cta"
+            >
               <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M3 5.55 10.95 4.4v7.15H3V5.55Zm8.95-1.3L21 3v8.55h-9.05V4.25ZM3 12.55h7.95v7.15L3 18.55v-6Zm8.95 0H21V21l-9.05-1.25v-7.2Z"/>
               </svg>
-              <span>Descargar para Windows</span>
-              <span class="btn-meta" id="hero-win-version">v1.0.0 · x64</span>
+              <span>Descargar en Microsoft Store</span>
+              <span class="btn-meta">Gratis · Win 10/11</span>
             </a>
 
             <a href="#descarga-android" class="btn btn-secondary">
@@ -326,7 +339,7 @@
             </div>
             <h3 class="feature-title">Emulación Xbox Native (XInput)</h3>
             <p class="feature-text">
-              Windows reconoce XDualPad como un control estándar de Xbox. Funciona de inmediato en Steam, Xbox Game Pass, Epic Games y emuladores.
+              Windows reconoce XDualPad como un control estándar de Xbox 360 con soporte de vibración (rumble). Funciona al instante en Steam, Xbox Game Pass, Epic Games y emuladores.
             </p>
           </article>
 
@@ -378,9 +391,9 @@
                 <path d="M13 2L4.5 13.5H11L10 22L19.5 10.5H13L13 2Z" stroke-linejoin="round"/>
               </svg>
             </div>
-            <h3 class="feature-title">Multi-mando y baja latencia</h3>
+            <h3 class="feature-title">Multi-mando y baja latencia UDP</h3>
             <p class="feature-text">
-              Conecta hasta 4 mandos simultáneos (`Mando 1` – `Mando 4`) en la misma PC por red local Wi-Fi o USB con mínima carga de CPU.
+              Conecta hasta 4 mandos simultáneos (<code>Mando 1</code> – <code>Mando 4</code>) en la misma PC por red local Wi-Fi sin necesidad de internet y con reconexión automática.
             </p>
           </article>
 
@@ -391,9 +404,9 @@
                 <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </div>
-            <h3 class="feature-title">Instalación guiada en Windows</h3>
+            <h3 class="feature-title">Verificado en Microsoft Store</h3>
             <p class="feature-text">
-              Un único instalador para Windows 10 y Windows 11 que configura el servidor de XDualPad y el controlador virtual XInput sin pasos complejos.
+              Instalación en 1 clic firmada por Microsoft, sin alertas de seguridad, con 6 idiomas y asistente guiado para configurar ViGEmBus y el Firewall UDP.
             </p>
           </article>
         </div>
@@ -411,9 +424,9 @@
         <div class="steps-grid">
           <div class="step-item">
             <span class="step-num">01</span>
-            <h3 class="step-title">Instala XDualPad en Windows</h3>
+            <h3 class="step-title">Instala XDualPad desde Microsoft Store</h3>
             <p class="step-text">
-              Descarga y ejecuta el instalador para PC. El asistente configura el servicio receptor y el controlador virtual de Xbox automáticamente.
+              Descarga la app oficial para Windows 10/11. En la primera apertura, el asistente guiado configura ViGEmBus y el Firewall UDP automáticamente.
             </p>
           </div>
 
@@ -421,7 +434,7 @@
             <span class="step-num">02</span>
             <h3 class="step-title">Enlaza tu dispositivo Android</h3>
             <p class="step-text">
-              Conecta tu teléfono por red local Wi-Fi o USB (app de Android próximamente disponible) y elige entre Estándar, Shooter o Carreras.
+              Conecta tu teléfono a la misma red Wi-Fi, detecta tu PC automáticamente y elige entre los modos Estándar, Shooter o Carreras.
             </p>
           </div>
 
@@ -443,12 +456,12 @@
           <span class="section-kicker">Descargas oficiales</span>
           <h2 class="section-title">Obtén XDualPad</h2>
           <p class="section-desc">
-            Actualmente el instalador estable está disponible únicamente para Windows. La aplicación complementaria para Android se publicará próximamente.
+            La aplicación de escritorio ya está publicada oficialmente en Microsoft Store (firmada y verificada). La app complementaria para Android se publicará próximamente en Google Play.
           </p>
         </div>
 
         <div class="downloads-grid">
-          <!-- Windows Card (Available) -->
+          <!-- Windows Card (Published on Microsoft Store) -->
           <article class="download-card is-available" id="descarga-windows">
             <div class="download-card-top">
               <div class="platform-identity">
@@ -459,7 +472,7 @@
                 </span>
                 <div>
                   <h3 class="platform-name">XDualPad para Windows</h3>
-                  <span class="platform-sub">Servidor de escritorio + controlador virtual</span>
+                  <span class="platform-sub">Receptor de escritorio oficial · Microsoft Store</span>
                 </div>
               </div>
               <span class="availability-tag is-live">
@@ -469,7 +482,7 @@
             </div>
 
             <p class="download-desc">
-              Incluye el servidor local de XDualPad, gestión de mandos virtuales (hasta 4 simultáneos) y soporte nativo de emulación Xbox (XInput).
+              Incluye el motor receptor UDP integrado, gestión de hasta 4 mandos Xbox 360 virtuales, asistente automático de requisitos y soporte para 6 idiomas.
             </p>
 
             <dl class="download-meta">
@@ -482,30 +495,31 @@
                 <dd>Windows 10 / 11 (64-bit)</dd>
               </div>
               <div>
-                <dt>Formato</dt>
-                <dd id="dl-win-format">Instalador (.exe)</dd>
+                <dt>Distribución</dt>
+                <dd id="dl-win-format">Microsoft Store (MSIX)</dd>
               </div>
               <div>
                 <dt>Tamaño aprox.</dt>
-                <dd id="dl-win-size">24 MB</dd>
+                <dd id="dl-win-size">71 MB</dd>
               </div>
             </dl>
 
             <div class="download-actions">
               <a
-                href="downloads/XDualPad-Setup-1.0.0.exe"
-                download
+                href="https://apps.microsoft.com/detail/9NSH10HN4WX7"
+                target="_blank"
+                rel="noopener noreferrer"
                 class="btn btn-primary btn-full"
-                id="win-download-btn"
+                id="win-store-btn"
               >
-                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                  <path d="M12 4v11m0 0l-4-4m4 4l4-4" stroke-linecap="round" stroke-linejoin="round"/>
-                  <path d="M5 19h14" stroke-linecap="round"/>
+                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3 5.55 10.95 4.4v7.15H3V5.55Zm8.95-1.3L21 3v8.55h-9.05V4.25ZM3 12.55h7.95v7.15L3 18.55v-6Zm8.95 0H21V21l-9.05-1.25v-7.2Z"/>
                 </svg>
-                <span>Descargar instalador para Windows</span>
+                <span>Descargar gratis en Microsoft Store</span>
               </a>
               <p class="download-footnote" id="win-checksum-note">
-                Archivo: <code>XDualPad-Setup-Windows.exe</code> · Requiere permisos de administrador para instalar el driver XInput.
+                Firmado y verificado por Microsoft Store (sin alertas de SmartScreen) · No requiere Java ni Python ·
+                <a href="ms-windows-store://pdp/?productid=9NSH10HN4WX7">Abrir directo en la app Store</a>.
               </p>
             </div>
           </article>
@@ -541,7 +555,7 @@
             <dl class="download-meta">
               <div>
                 <dt>Estado</dt>
-                <dd>En preparación</dd>
+                <dd>En revisión</dd>
               </div>
               <div>
                 <dt>Compatibilidad</dt>
@@ -549,11 +563,11 @@
               </div>
               <div>
                 <dt>Conexión</dt>
-                <dd>Wi-Fi local / USB</dd>
+                <dd>Wi-Fi local (UDP)</dd>
               </div>
               <div>
                 <dt>Distribución</dt>
-                <dd>APK directo</dd>
+                <dd>Google Play</dd>
               </div>
             </dl>
 
@@ -563,10 +577,10 @@
                   <circle cx="12" cy="12" r="8.5"/>
                   <path d="M12 7.5V12l3 2" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
-                <span>Descarga para Android · Próximamente</span>
+                <span>Google Play · Próximamente</span>
               </button>
               <p class="download-footnote">
-                Por ahora solo está publicado el instalador de Windows. El enlace de descarga para Android se habilitará aquí mismo en su lanzamiento.
+                Por ahora ya está disponible la versión oficial de Windows en Microsoft Store. El enlace de Google Play se habilitará aquí en su lanzamiento.
               </p>
             </div>
           </article>
@@ -585,11 +599,11 @@
         <div class="specs-table" role="region" aria-label="Especificaciones técnicas de XDualPad">
           <div class="spec-row">
             <span class="spec-key">Sistema operativo (PC)</span>
-            <span class="spec-val">Windows 10 (1903+) o Windows 11 — 64-bit (x64)</span>
+            <span class="spec-val">Windows 10 (1809+) o Windows 11 — 64-bit (x64)</span>
           </div>
           <div class="spec-row">
             <span class="spec-key">Protocolo de emulación</span>
-            <span class="spec-val">Xbox 360 / Xbox Native (XInput estándar de Windows)</span>
+            <span class="spec-val">Xbox 360 / Xbox Native (XInput estándar mediante ViGEmBus)</span>
           </div>
           <div class="spec-row">
             <span class="spec-key">Modos táctiles disponibles</span>
@@ -597,15 +611,19 @@
           </div>
           <div class="spec-row">
             <span class="spec-key">Funciones integradas</span>
-            <span class="spec-val">Giroscopio · L3 AUTO (sprint automático) · Gatillos analógicos 0–100 %</span>
+            <span class="spec-val">Giroscopio · L3 AUTO · Gatillos analógicos 0–100 % · Vibración (Rumble)</span>
           </div>
           <div class="spec-row">
             <span class="spec-key">Controles simultáneos</span>
-            <span class="spec-val">Hasta 4 dispositivos virtuales activos (Mando 1 – Mando 4)</span>
+            <span class="spec-val">Mando 1 gratuito · Hasta 4 mandos simultáneos (Mando 1 – Mando 4 con XDualPad Pro)</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-key">Idiomas disponibles</span>
+            <span class="spec-val">Español · English · Português · 中文 (简体) · Français · हिन्दी</span>
           </div>
           <div class="spec-row">
             <span class="spec-key">Aplicación móvil (Android)</span>
-            <span class="spec-val">Android 9.0+ · Próximamente</span>
+            <span class="spec-val">Android 9.0+ · Próximamente en Google Play</span>
           </div>
         </div>
       </div>
@@ -622,12 +640,12 @@
         <div class="faq-list">
           <details class="faq-item" open>
             <summary class="faq-question">
-              <span>¿Necesito instalar controladores adicionales por separado?</span>
+              <span>¿Necesito instalar Java, Python o controladores manualmente?</span>
               <span class="faq-plus" aria-hidden="true"></span>
             </summary>
             <div class="faq-answer">
               <p>
-                No. El instalador de Windows incluye y configura automáticamente el controlador virtual necesario para que Windows reconozca XDualPad como un control de Xbox sin pasos manuales.
+                No necesitas instalar Java ni Python. Al abrir XDualPad por primera vez, el asistente integrado detecta si falta el driver virtual <code>ViGEmBus</code> o el permiso de Windows Firewall y los configura automáticamente con un clic.
               </p>
             </div>
           </details>
@@ -639,7 +657,19 @@
             </summary>
             <div class="faq-answer">
               <p>
-                Al emular un control Xbox Native (XInput), es compatible con la gran mayoría de juegos de PC en Steam, Xbox Game Pass, Epic Games Store, EA App, GOG y emuladores.
+                Al emular un control Xbox 360 nativo (XInput), es compatible con la gran mayoría de juegos de PC en Steam, Xbox Game Pass, Epic Games Store, EA App, GOG y emuladores.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>¿Cómo funciona el soporte para hasta 4 mandos simultáneos?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                El <strong>Mando 1</strong> (puerto UDP <code>5555</code>) está desbloqueado gratis por defecto. Al conectar al menos un teléfono con <strong>XDualPad Pro</strong>, se desbloquean los <strong>Mandos 2, 3 y 4</strong> durante toda la sesión para que tus amigos puedan jugar contigo incluso desde la versión gratuita.
               </p>
             </div>
           </details>
@@ -663,7 +693,7 @@
             </summary>
             <div class="faq-answer">
               <p>
-                La app de Android se encuentra en etapa final de pruebas. Por el momento solo está disponible el instalador de Windows y habilitaremos la descarga móvil en esta misma página en cuanto sea publicada.
+                La app de Android se encuentra en etapa final de publicación en Google Play. Por el momento ya puedes descargar la app oficial de Windows desde Microsoft Store y habilitaremos el enlace de Google Play en esta misma página en cuanto esté activa.
               </p>
             </div>
           </details>
@@ -679,39 +709,19 @@
         <img src="assets/xdualpad-logo.jpg" alt="" class="footer-logo" width="20" height="20" aria-hidden="true" />
         <span class="footer-brand">XDualPad</span>
         <span class="footer-sep">·</span>
-        <span class="footer-note">Simulador de control Xbox para PC</span>
+        <span class="footer-note">Control virtual de Xbox para PC</span>
       </div>
       <div class="footer-right">
         <a href="#modos">Modos</a>
         <span class="footer-sep">·</span>
-        <a href="#descargas">Windows (Disponible)</a>
+        <a href="https://apps.microsoft.com/detail/9NSH10HN4WX7" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
         <span class="footer-sep">·</span>
-        <a href="#descarga-android">Android (Próximamente)</a>
+        <a href="./Politicas.html">Términos y condiciones</a>
         <span class="footer-sep">·</span>
         <span class="footer-copy">© <span id="current-year">2026</span> XDualPad</span>
       </div>
     </div>
   </footer>
-
-  <!-- Clean Modal for Missing Local Installer Binary -->
-  <div class="modal-backdrop" id="download-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-panel">
-      <div class="modal-header">
-        <h3 id="modal-title">Instalador de Windows pendiente de adjuntar</h3>
-        <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar">×</button>
-      </div>
-      <p class="modal-body">
-        La página está lista para distribuir <code>XDualPad-Setup-Windows.exe</code>, pero el archivo ejecutable aún no se ha colocado en la carpeta <code>downloads/</code> del sitio.
-      </p>
-      <div class="modal-code-hint">
-        Ruta esperada: <code>downloads/XDualPad-Setup-Windows.exe</code><br />
-        También puedes configurar una URL externa (GitHub Releases, CDN, etc.) en <code>app.js</code>.
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-primary" id="modal-ok">Entendido</button>
-      </div>
-    </div>
-  </div>
 
   <script src="app.js"></script>
 </body>
